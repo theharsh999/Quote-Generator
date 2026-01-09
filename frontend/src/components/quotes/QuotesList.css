@@ -1,0 +1,23 @@
+.category-select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 20px;
+}
+
+.quote-card {
+  background: #fafafa;
+  border-left: 4px solid #007bff;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 4px;
+}
+
+.quote-text {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.quote-author {
+  font-size: 13px;
+  color: #777;
+}
